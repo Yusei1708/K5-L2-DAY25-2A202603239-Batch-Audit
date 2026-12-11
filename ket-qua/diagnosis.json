@@ -1,0 +1,83 @@
+{
+  "group": "2A202603239",
+  "lots": {
+    "lo1": {
+      "flag": true,
+      "type": "L-XY",
+      "scope": "ALL",
+      "fix": {
+        "dx": -0.4,
+        "dy": 0.4
+      },
+      "evidence": "batch_report shift_mag=0.43m (+43.6% tot pts); soi V2 3/3 box (s01f29:p10, s03f21:p26, s05f39:p33) lech XY; sau fix tot_pts=45625 (+46.9%), V3 3 box & QC 12 box het L-XY",
+      "verdict": "Release",
+      "root_cause": "quy trình",
+      "opened": 6,
+      "final_file": "lo1_fixed.json"
+    },
+    "lo2": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {},
+      "evidence": "khong co chi so nao vuot nguong (dz_g=+0.079m, Car 4.39x1.83x1.56m, shift=(0,0)); V2 3/3 box OK; QC 9 box: 0 nang, 1 chinh (E6 le)",
+      "verdict": "Release",
+      "root_cause": "",
+      "opened": 3,
+      "final_file": ""
+    },
+    "lo3": {
+      "flag": true,
+      "type": "L-YAW",
+      "scope": "Cyclist",
+      "fix": {
+        "dyaw": 3.141593
+      },
+      "evidence": "8/9 (88.9%) Cyclist song song Car trong 8m nguoc >135 deg; soi V2 cam01 2/2 Cyclist nguoc 180 deg, Car dung; sau xoay pi V3 3/3 Cyclist & QC E1=0/11",
+      "verdict": "Release",
+      "root_cause": "nhãn",
+      "opened": 6,
+      "final_file": "lo3_fixed.json"
+    },
+    "lo4": {
+      "flag": true,
+      "type": "L-SIZE",
+      "scope": "Car",
+      "fix": {
+        "scale_l": 1.17,
+        "scale_w": 1.17,
+        "scale_h": 1.17,
+        "keep_base": true
+      },
+      "evidence": "135 Car 3.54x1.49x1.27m (0.0% Bang 4.3, E3=35.6%); Cyclist binh thuong; sau scale 1.17 Car dat 4.14x1.74x1.49m (61% Bang 4.3, E3=0.7%); QC 0/11 E3",
+      "verdict": "Release",
+      "root_cause": "quy trình",
+      "opened": 6,
+      "final_file": "lo4_fixed.json"
+    },
+    "lo5": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {},
+      "evidence": "batch_report L-NONE (Car dz_g=+0.143m, Cyclist +0.026m); soi V2 3 box (s05f19:p7 la E6 bui cay le); QC 9 box: 0 nang, 2 chinh (E4, E6 le cua model)",
+      "verdict": "Release",
+      "root_cause": "",
+      "opened": 3,
+      "final_file": ""
+    },
+    "lo6": {
+      "flag": true,
+      "type": "L-Z",
+      "scope": "ALL",
+      "fix": {
+        "dz": -0.5
+      },
+      "evidence": "Car dz_g=+0.518m (E2=71.1%), Cyclist +0.555m; soi V2 3/3 box lo lung +0.45..+0.53m; sau dz=-0.50 Car dz_g=+0.018m, QC 0/8 E2 (3 E6 la loi le PP toan lo chi 4.2%)",
+      "verdict": "Release",
+      "root_cause": "cảm biến",
+      "opened": 6,
+      "final_file": "lo6_fixed.json"
+    }
+  }
+}

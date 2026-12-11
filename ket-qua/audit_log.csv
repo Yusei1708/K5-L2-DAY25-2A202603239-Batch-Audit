@@ -1,0 +1,31 @@
+lot,frame,box_id,class,pass,reviewer,opened,code,level,scope,fixed,note
+lo1,s01f29,p10,Car,2,P1,Y,E7,chinh,lo,Y,Hop dich (+0.40 -0.40)m so voi cum diem LiDAR va cam08; n_pts=225 dz_g=+0.23m
+lo1,s03f21,p26,Cyclist,2,P1,Y,E7,chinh,lo,Y,Cyclist bi dich ra ria cum diem d_xy=(+0.56 -0.46)m tren BEV va cam01
+lo1,s05f39,p33,Car,2,P1,Y,E7,chinh,lo,Y,Xe Tesla trang tren cam01 bi hop lech han sang phai (-Y) d_xy=(+1.22 -0.55)m
+lo2,s01f05,p8,Truck,2,P1,Y,OK,,le,N,Khung Truck 5.69x2.46x2.84m (648 diem) khop goc L-shape tren LiDAR va cam05
+lo2,s01f05,p24,Car,2,P1,Y,OK,,le,N,Sedan trang cam01 (443 diem) sat dat dz_g=+0.029m; dau xe 358 deg dung huong
+lo2,s01f44,p3,Cyclist,2,P1,Y,OK,,le,N,Cyclist cam01 (43 diem) dung huong 359 deg va sat mat dat dz_g=-0.086m
+lo3,s01f33,p9,Cyclist,2,P1,Y,E1,nang,lo,Y,Cam01 thay dau xe dap/xe may huong +X nhung hop quay 191 deg nguoc 180 deg
+lo3,s01f33,p23,Cyclist,2,P1,Y,E1,nang,lo,Y,Cam01 thay nguoi di xe may huong ve le trai (~112 deg) nhung hop quay 292 deg nguoc 180 deg
+lo3,s03f14,p5,Car,2,P1,Y,OK,,le,N,Car cam05 (73 diem) mat truoc mau trang quay dung huong xe; xac nhan Car khong bi L-YAW
+lo4,s02f27,p1,Cyclist,2,P1,Y,OK,,le,N,Cyclist 2.13x0.69x1.78m nam trong Bang 4.3 khop cam08; Cyclist khong bi L-SIZE
+lo4,s02f27,p7,Car,2,P1,Y,E3,nang,lo,Y,Car cam05 co kich thuoc 3.98x1.50x1.27m bi thu nho (~0.85x) duoi Bang 4.3
+lo4,s04f07,p1,Car,2,P1,Y,E3,nang,lo,Y,Car SUV cam05 co kich thuoc 3.66x1.54x1.36m nho hon cum diem thuc (~0.85x)
+lo5,s04f58,p19,Car,2,P1,Y,OK,,le,N,Car sau hang rao cam05 (64 diem) sat mat dat dz_g=+0.142m; khong co loi ca lo
+lo5,s01f18,p17,Cyclist,2,P1,Y,OK,,le,N,Cyclist sau hang rao cam07 (182 diem) 1.94x0.62x1.68m trong Bang 4.3
+lo5,s05f19,p7,Pedestrian,2,P1,Y,E6,nhe,le,N,Box ma (27 diem) bat nham bui cay cam05 dz_g=+0.856m; la nhieu model le khong phai L-Z
+lo6,s01f43,p10,Car,2,P1,Y,E2,nang,lo,Y,Sedan trang cam01 (1357 diem) lo lung dz_g=+0.526m tren mat dat g=-1.81m
+lo6,s01f56,p3,Car,2,P1,Y,E2,nang,lo,Y,Sedan trang cam01 (779 diem) lo lung dz_g=+0.454m tren mat dat g=-1.79m
+lo6,s02f34,p4,Cyclist,2,P1,Y,E2,nang,lo,Y,Cyclist cam01 (65 diem) lo lung dz_g=+0.480m tren mat dat g=-1.76m
+lo1,s01f59,p23,Car,3,P1,Y,E4,chinh,le,N,Sau sua XY hop om sat cum diem (122 diem dz=-0.17m) nhung cam01 la bai xe dap (loi le E4)
+lo1,s01f59,p31,Car,3,P1,Y,E6,nhe,le,N,Sau sua XY (305 diem) nhung cam05 la hang cay ven duong (box ma E6 le)
+lo1,s05f39,p24,Cyclist,3,P1,Y,OK,,le,N,Sau sua dx=-0.40 dy=+0.40: Cyclist cam08 (386 diem) nam chinh giua cum diem yaw=87 deg
+lo3,s03f45,p2,Cyclist,3,P1,Y,OK,,le,N,Sau xoay dyaw=pi: xe may cam08 (510 diem) mat truoc mau trang khop dung dau xe
+lo3,s03f45,p4,Cyclist,3,P1,Y,OK,,le,N,Sau xoay dyaw=pi: xe dap cam08 (70 diem) mat truoc mau trang khop dung dau xe
+lo3,s04f59,p14,Cyclist,3,P1,Y,OK,,le,N,Sau xoay dyaw=pi: xe dap cam06 (193 diem) mat truoc khop dung chieu di chuyen
+lo4,s03f52,p39,Car,3,P1,Y,E6,nhe,le,N,Sau scale 1.17 kich thuoc 4.22x1.69x1.52m; hop nay bat nham hang rao cam05 (loi le E6)
+lo4,s03f52,p42,Car,3,P1,Y,OK,,le,N,Sau scale 1.17: SUV trang cam01 dat 3.99x1.80x1.54m (Bang 4.3 OK) 696 diem dz_g=+0.128m
+lo4,s04f07,p6,Car,3,P1,Y,OK,,le,N,Sau scale 1.17: MPV cam08 dat 4.75x1.85x1.51m (Bang 4.3 OK) 4414 diem om khit xe
+lo6,s01f43,p19,Car,3,P1,Y,OK,,le,N,Sau dz=-0.50: sedan xanh cam05 (2348 diem) banh xe sat mat duong dz_g=+0.057m
+lo6,s01f56,p31,Car,3,P1,Y,E6,nhe,le,N,Sau dz=-0.50: box ma tren tan cay cam05 (343 diem) van cao dz_g=+0.431m (loi le E6)
+lo6,s05f41,p4,Cyclist,3,P1,Y,OK,,le,N,Sau dz=-0.50: Cyclist cam08 (83 diem) dat dz_g=+0.164m nam trong nguong 0.30m

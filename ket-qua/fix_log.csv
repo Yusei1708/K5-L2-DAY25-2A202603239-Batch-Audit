@@ -1,0 +1,5 @@
+lot,scope,class,param,value,reason,n_boxes,before,after,rechecked
+lo1,lo,ALL,dx;dy,-0.40;+0.40,L-XY dich chuyen he thong toan lo (+0.40 -0.40)m lam lech hop khoi cum diem LiDAR,220,shift_mag=0.43m zero_tot=31062 best_cap=5796,L-NONE tot_pts=45625 (+46.9%) gain<5%,s01f59:p23;s01f59:p31;s05f39:p24
+lo3,lo,Cyclist,dyaw,+3.141593,L-YAW nguoc dau 180 deg tren class Cyclist (8/9 cap song song Car lech >135 deg va xac nhan cam01),38,parallel_flip_rate=0.889 (8/9),L-NONE parallel_flip_rate=0.111 (1/9),s03f45:p2;s03f45:p4;s04f59:p14
+lo4,lo,Car,scale-l;scale-w;scale-h;keep-base,1.17;1.17;1.17;true,L-SIZE Car bi co nho ~0.85x (0% dat Bang 4.3; Cyclist binh thuong),135,med=3.54x1.49x1.27m in_4_3=0.000 e3_rate=0.356,L-NONE med=4.14x1.74x1.49m in_4_3=0.610 e3_rate=0.007,s03f52:p39;s03f52:p42;s04f07:p6
+lo6,lo,ALL,dz,-0.50,L-Z toan lo lo lung ~+0.52m so voi mat dat LiDAR (E2=71.1% Car; 67.8% Cyclist),192,Car dz_g=+0.518m E2=0.711; Cyc dz_g=+0.555m,L-NONE Car dz_g=+0.018m E2=0.289; Cyc dz_g=+0.055m,s01f43:p19;s01f56:p31;s05f41:p4

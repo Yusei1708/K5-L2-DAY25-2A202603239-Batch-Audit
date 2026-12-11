@@ -49,4 +49,5 @@ Cách rút box: Với lô có cờ từ script, chọn tối đa 3 box mang cờ
 
 ## 5. Thay đổi sau khóa (ghi giờ và lý do)
 
--
+- thay đổi 16:10: Điều chỉnh phân bổ thực tế từ 4+2 lượt/lô sang **3 lượt Vòng 2 cho cả 6 lô (18 lượt) + 3 lượt Vòng 3 cho 4 lô có sửa (`lo1`, `lo3`, `lo4`, `lo6` = 12 lượt), tổng 30/40 lượt** (còn dư 10 lượt dự phòng) vì `lo2` và `lo5` sạch (`L-NONE`) không phát sinh bản sửa nên không cần mở lại Vòng 3, đồng thời tăng Vòng 3 lên 3 box/lô để xác minh chắc chắn cả class chính và phụ sau sửa.
+

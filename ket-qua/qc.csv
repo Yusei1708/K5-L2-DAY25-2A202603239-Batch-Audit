@@ -1,0 +1,61 @@
+lot,frame,box_id,class,lot_sha256,reviewer,code,level,note
+lo1,s01f29,p4,Car,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,P1,OK,,Sedan den cam01 khop; dz_g=-0.18m; 4.07x1.73x1.45m
+lo1,s01f29,p18,Car,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,P1,E6,nang,Box ma r=1.4m nam ngay tren noc xe thu
+lo1,s01f29,p19,Cyclist,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,P1,OK,,Xe dap/may cam05 r=41.1m khop sau sua XY; dz_g=+0.19m
+lo1,s01f59,p31,Car,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,P1,E6,chinh,Box ma bat nham hang rao/bui cay cam05 (loi le model)
+lo1,s03f21,p10,Car,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,P1,E2,nhe,SUV xam cam01 khop XY; day hoi lun dz_g=-0.33m
+lo1,s03f21,p20,Car,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,P1,E4,chinh,"Cam01 la bai xe dap cong cong, gan nham class Car"
+lo1,s03f49,p18,Cyclist,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,P1,E2,chinh,Cyclist cam08 lo lung dz_g=+0.71m tren bui cay
+lo1,s03f49,p36,Cyclist,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,P1,E6,nhe,Box ma nhe tren tan cay/rao ven duong cam08
+lo1,s05f39,p16,Cyclist,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,P1,OK,,Cyclist sau hang rao cam08 khop diem; dz_g=-0.22m
+lo1,s05f39,p18,Car,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,P1,E6,nang,Box ma r=0.4m tren noc xe thu
+lo1,s05f39,p20,Cyclist,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,P1,E2,chinh,Cyclist cam06 lo lung dz_g=+0.93m tren bui cay
+lo1,s05f39,p24,Cyclist,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,P1,E2,nhe,Cyclist cam08 (386 diem) nam dung cum diem; dz_g=+0.42m do le cao
+lo2,s01f05,p9,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,SUV cam05 khop cum diem 158; dz_g=+0.10m; 359 deg
+lo2,s01f05,p14,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,Sedan xanh cam05 (2577 diem); dz_g=+0.16m; dung huong
+lo2,s01f05,p19,Pedestrian,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,E6,chinh,Cam05 khong co nguoi di bo o mui xe xanh
+lo2,s03f33,p6,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,E3,nhe,Xe may cam01 dung huong nhung hop hoi thap h=1.13m dz_g=+0.46m
+lo2,s04f12,p18,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,Sedan xanh r=47.5m cam01 (46 diem); 4.16x1.84x1.50m
+lo2,s05f28,p1,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,Sedan trang r=43.1m cam05 (68 diem); dz_g=+0.05m
+lo2,s05f28,p2,Truck,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,Truck r=29.9m cam07 (157 diem); 6.13x2.40x2.77m; dz_g=+0.18m
+lo2,s05f28,p7,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,E6,nhe,Cyclist nghi box ma trong bui cay cam05 (46 diem la)
+lo2,s05f28,p10,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,E6,nhe,Box trong bui cay canh xe tai cam07
+lo3,s01f33,p10,Cyclist,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P1,E2,nhe,Cyclist sau bui cam05 dung huong sau sua; dz_g=+0.53m do via he
+lo3,s01f33,p16,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P1,E4,chinh,"Cam01 la hang xe dap cong cong, gan nham Car"
+lo3,s01f33,p30,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P1,E6,chinh,Box ma r=46.5m tren bui hoa cam05 (27 diem)
+lo3,s03f14,p7,Cyclist,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P1,OK,,Cyclist cam08 (35 diem) dung huong 269 deg sau xoay dyaw=pi
+lo3,s03f45,p18,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P1,E6,nang,Box ma cam05 chi co 3 diem tren bui cay
+lo3,s03f45,p37,Cyclist,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P1,E6,chinh,Cyclist cam07 bat nham cot bien bao (169 diem)
+lo3,s03f45,p40,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P1,OK,,Sedan den r=37.5m cam01 (24 diem) dung chieu
+lo3,s04f59,p3,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P1,E6,nhe,Cam06 hop trong sat hang rao (152 diem hang rao)
+lo3,s05f12,p32,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P1,E4,chinh,"Cam01 la xe may/ba gac nho, gan nham Car"
+lo3,s05f24,p32,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P1,E4,chinh,"Cam05 la hang xe dap cong cong, gan nham Car"
+lo3,s05f24,p33,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P1,OK,,Sedan bac r=28.1m cam05 (115 diem); dz_g=+0.14m; dung chieu
+lo4,s02f06,p9,Cyclist,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P1,OK,,Cyclist cam01 (65 diem) 1.91x0.60x1.70m; dz_g=+0.18m
+lo4,s02f06,p27,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P1,E6,nang,Box ma r=0.5m tren noc xe thu
+lo4,s03f52,p4,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P1,E6,chinh,Box ma cam08 tren bui cay/hang rao; dz_g=+0.80m
+lo4,s03f52,p12,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P1,OK,,Sedan do cam01 (110 diem) sau scale 1.17 dat 4.52x1.90x1.55m
+lo4,s04f07,p9,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P1,OK,,Car cam05 (190 diem) sau scale dat 4.00x1.73x1.51m; dz_g=+0.11m
+lo4,s04f07,p19,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P1,E2,nhe,SUV bac cam01 dung kich thuoc moi; day hoi cao dz_g=+0.43m
+lo4,s04f07,p26,Cyclist,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P1,E6,nhe,Cyclist cam05 bat nham hang rao vang
+lo4,s05f09,p2,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P1,OK,,Car den cam08 (347 diem) 4.41x1.78x1.49m; dz_g=+0.05m
+lo4,s05f09,p6,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P1,OK,,Sedan bac cam01 (360 diem) 3.75x1.84x1.36m; dz_g=+0.17m
+lo4,s05f09,p19,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P1,OK,,Hatchback trang cam01 (684 diem) 4.21x1.79x1.58m; dz_g=+0.02m
+lo4,s05f09,p21,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P1,OK,,Car trang r=46.7m cam07 (39 diem) 4.61x1.82x1.55m
+lo5,s01f18,p23,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,E6,nhe,Cyclist trong bui cay cam08 (75 diem la)
+lo5,s01f40,p10,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,OK,,Car trang r=45.0m cam01 (61 diem) 4.14x1.88x1.69m; dz_g=+0.14m
+lo5,s01f40,p11,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,E6,nhe,Box canh xe/le cam05 (206 diem) dz_g=-0.37m
+lo5,s01f40,p24,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,E4,chinh,"Cam01 la hang xe dap via he, gan nham Car"
+lo5,s04f13,p6,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,E6,chinh,Cam07 box ma tren tuong ton cong truong (223 diem)
+lo5,s04f13,p8,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,OK,,Car xam r=45.9m cam01 (22 diem) 3.86x1.62x1.41m
+lo5,s05f19,p5,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,OK,,Sedan bac cam01 (1016 diem) 4.34x1.74x1.45m; dz_g=+0.16m
+lo5,s05f19,p15,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,E6,nhe,Box trong hang rao bui cay cam06
+lo5,s05f19,p27,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,E6,nhe,Cyclist tren goc cay/bui cam07 (296 diem)
+lo6,s01f56,p10,Cyclist,9bb17b1665884c76a43f3118c79b823d626d9cb779165f847f98052a5db36775,P1,OK,,Cyclist cam01 (68 diem) sau dz=-0.50 dat dz_g=+0.18m
+lo6,s01f56,p23,Cyclist,9bb17b1665884c76a43f3118c79b823d626d9cb779165f847f98052a5db36775,P1,E6,nhe,Cyclist cam05 tren bui cay (80 diem); dz_g=-0.23m
+lo6,s02f34,p10,Cyclist,9bb17b1665884c76a43f3118c79b823d626d9cb779165f847f98052a5db36775,P1,E6,nhe,Cyclist cam05 tren cot rao (61 diem); dz_g=-0.36m
+lo6,s02f34,p21,Car,9bb17b1665884c76a43f3118c79b823d626d9cb779165f847f98052a5db36775,P1,E4,chinh,"Cam01 la nguoi di xe may, gan nham Car; dz_g=+0.21m"
+lo6,s02f34,p29,Car,9bb17b1665884c76a43f3118c79b823d626d9cb779165f847f98052a5db36775,P1,OK,,SUV den cam01 (952 diem) sau dz=-0.50 dat dz_g=+0.30m
+lo6,s03f57,p33,Car,9bb17b1665884c76a43f3118c79b823d626d9cb779165f847f98052a5db36775,P1,E6,chinh,Box ma cam01 tren bui co sat hang rao (189 diem)
+lo6,s04f47,p11,Car,9bb17b1665884c76a43f3118c79b823d626d9cb779165f847f98052a5db36775,P1,E6,nang,Box ma r=1.1m sat hong/noc xe thu cam06
+lo6,s05f41,p23,Car,9bb17b1665884c76a43f3118c79b823d626d9cb779165f847f98052a5db36775,P1,E6,nang,Box ma r=0.3m tren noc xe thu
